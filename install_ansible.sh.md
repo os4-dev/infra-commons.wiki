@@ -70,3 +70,8 @@ sudo bash ./install_ansible.sh jammy
 
 ## 6. Verification
 After this script is successfully executed (usually as part of install_iac_tools.sh), Ansible should be installed. Verification is typically done after install_iac_tools.sh completes:
+
+```bash
+ansible --version
+```
+ansible --version
