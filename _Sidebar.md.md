@@ -1,5 +1,4 @@
 * [[Home]]
-#* ---
 * **Scripts**
     * [[Scripts Overview]]
     * [[install_iac_tools.sh]]
