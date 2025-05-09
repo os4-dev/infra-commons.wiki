@@ -68,3 +68,11 @@ sudo bash ./install_iac_tools.sh --dev-only
 ```
 ## 6. Перевірка
 Після запуску скрипту ви можете перевірити встановлення за допомогою:
+```bash
+ansible --version
+tofu --version
+shellcheck --version (якщо встановлено з прапорцями --dev або --dev-only)
+```
+
+## 7. Англійська версія / English Version
+[[install_iac_tools.sh|English documentation for install_iac_tools.sh]]
