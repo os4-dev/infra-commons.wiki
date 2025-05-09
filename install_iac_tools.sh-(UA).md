@@ -1,4 +1,5 @@
-# Скрипт: install_iac_tools.sh
+## 7. Англійська версія / English Version
+[[install_iac_tools.sh|install_iac_tools.sh]]
 
 ## 1. Призначення
 Цей скрипт координує встановлення основних інструментів Інфраструктури як Коду (IaC), переважно Ansible та OpenTofu, на системах на базі Debian/Ubuntu. Він також обробляє встановлення їхніх залежностей і може опціонально встановлювати поширені інструменти розробки.
@@ -73,6 +74,3 @@ ansible --version
 tofu --version
 shellcheck --version (якщо встановлено з прапорцями --dev або --dev-only)
 ```
-
-## 7. Англійська версія / English Version
-[[install_iac_tools.sh|install_iac_tools.sh]]
