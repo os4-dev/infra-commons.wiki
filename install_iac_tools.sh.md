@@ -77,5 +77,5 @@ tofu --version
 shellcheck --version (if installed with --dev or --dev-only)
 ```
 
-## 5. Ukrainian Version / Українська версія
+## 7. Ukrainian Version / Українська версія
 [[install_iac_tools.sh-UA|Українська документація для install_iac_tools.sh]]
