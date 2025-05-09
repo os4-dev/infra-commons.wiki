@@ -56,3 +56,4 @@
 ```bash
 sudo bash ./install_ansible.sh <кодове_ім'я_ppa_ubuntu>
 ```
+  * <кодове_ім'я_ppa_ubuntu>: Кодове ім'я PPA Ubuntu, яке слід використовувати (наприклад, jammy, focal, bionic). Воно визначається скриптом install_iac_tools.sh на основі виявленої ОС.
