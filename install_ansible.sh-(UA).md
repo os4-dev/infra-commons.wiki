@@ -57,3 +57,12 @@
 sudo bash ./install_ansible.sh <ubuntu_ppa_codename>
 ```
   * <ubuntu_ppa_codename>: Кодове ім'я PPA Ubuntu, яке слід використовувати (наприклад, jammy, focal, bionic). Воно визначається скриптом install_iac_tools.sh на основі виявленої ОС.
+
+## 5. Приклади
+Оскільки цей скрипт призначений для виклику скриптом install_iac_tools.sh, приклад прямого виконання наведено для внутрішнього тестування/розуміння:
+
+```bash
+# Приклад: Спроба ручного налаштування Ansible для PPA Ubuntu 22.04 "Jammy Jellyfish"
+sudo bash ./install_ansible.sh jammy
+```
+
