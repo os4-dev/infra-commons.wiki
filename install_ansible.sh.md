@@ -1,7 +1,6 @@
 # Script: install_ansible.sh
 
-[[install_ansible.sh-UA|Читати українською (View Ukrainian Version)]]
-[[Читати українською (View Ukrainian Version)|install_ansible.sh(UA)]]
+[[Читати українською (View Ukrainian Version)|install_ansible.sh (UA)]]
 
 ## 1. Purpose
 
