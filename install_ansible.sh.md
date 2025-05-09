@@ -65,3 +65,12 @@ It expects one argument:
 sudo bash ./install_ansible.sh <ubuntu_ppa_codename>
 ```
    * <ubuntu_ppa_codename>: The codename of the Ubuntu PPA to use (e.g., jammy, focal, bionic). This is determined by install_iac_tools.sh based on the detected OS.
+
+---
+## 5. Examples
+As this script is meant to be called by install_iac_tools.sh, a direct execution example is for internal testing/understanding:
+
+```bash
+# Example: Manually trying to set up Ansible for Ubuntu 22.04 "Jammy Jellyfish" PPA
+sudo bash ./install_ansible.sh jammy
+```
