@@ -75,4 +75,4 @@ shellcheck --version (якщо встановлено з прапорцями --
 ```
 
 ## 7. Англійська версія / English Version
-[[install_iac_tools.sh|English documentation for install_iac_tools.sh]]
+[[install_iac_tools.sh|install_iac_tools.sh]]
