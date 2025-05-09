@@ -53,8 +53,17 @@ sudo bash ./install_iac_tools.sh [ОПЦІЇ]
 * --dev: Встановлює стандартні інструменти IaC ТА поширені інструменти розробки (наприклад, shellcheck).
 * -h, --help: Відображає довідкове повідомлення та виходить.
 
-5. Приклади
+## 5. Приклади
 Встановити тільки інструменти IaC (Ansible, OpenTofu):
 ```bash
 sudo bash ./install_iac_tools.sh
 ```
+Встановити інструменти IaC ТА інструменти розробки:
+```bash
+sudo bash ./install_iac_tools.sh --dev
+```
+Встановити ТІЛЬКИ інструменти розробки:
+```bash
+sudo bash ./install_iac_tools.sh --dev-only
+```
+## 6. Перевірка
