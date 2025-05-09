@@ -60,3 +60,22 @@ Install only IaC tools (Ansible, OpenTofu):
 sudo bash ./install_iac_tools.sh
 ```
 
+Install IaC tools AND Development tools:
+```bash
+sudo bash ./install_iac_tools.sh --dev
+```
+Install ONLY Development tools:
+```bash
+sudo bash ./install_iac_tools.sh --dev-only
+```
+## 6. Verification
+
+After running the script, you can verify the installations using:
+```bash
+ansible --version
+tofu --version
+shellcheck --version (if installed with --dev or --dev-only)
+```
+
+## 5. Ukrainian Version / Українська версія
+[[install_iac_tools.sh-UA|Українська документація для install_iac_tools.sh]]
