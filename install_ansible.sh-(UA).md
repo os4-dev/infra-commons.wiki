@@ -66,3 +66,9 @@ sudo bash ./install_ansible.sh <ubuntu_ppa_codename>
 sudo bash ./install_ansible.sh jammy
 ```
 
+## 6. Перевірка
+Після успішного виконання цього скрипту (зазвичай як частина install_iac_tools.sh), Ansible має бути встановлений. Перевірка зазвичай виконується після завершення install_iac_tools.sh:
+
+```bash
+ansible --version
+```
