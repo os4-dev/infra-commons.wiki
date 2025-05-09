@@ -1,4 +1,4 @@
-[[Перейти до англійської версії (View English Version)|install_ansible.sh]]
+[[Читати англійською (View English Version)|install_ansible.sh]]
 
 ## 1. Призначення
 
