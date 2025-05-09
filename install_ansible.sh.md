@@ -6,8 +6,6 @@
 
 This script is specifically designed to install Ansible on Debian/Ubuntu-based systems. It handles the necessary steps to add the official Ansible PPA (Personal Package Archive), install the GPG key for the repository, and then install the `ansible` package. It is typically invoked by the main `install_iac_tools.sh` script.
 
----
-
 ## 2. Prerequisites
 
 * **Operating System:** Debian or Ubuntu-based Linux distribution.
@@ -16,8 +14,6 @@ This script is specifically designed to install Ansible on Debian/Ubuntu-based s
 * **Internet connection:** Required to download the GPG key and packages.
 * **Core utilities:** `wget` (or `curl`), `gpg`, `apt-get`. These are usually installed by `install_iac_tools.sh`'s `prepare_system` function before this script is called.
 * **Argument:** This script expects one argument: the Ubuntu PPA codename to be used (e.g., `jammy`, `focal`). This is determined and passed by the `install_iac_tools.sh` script.
-
----
 
 ## 3. Architecture and Components
 
@@ -54,8 +50,6 @@ The `install_ansible.sh` script performs a focused set of tasks to set up the An
     * `grep`: To verify the repository file content.
     * `apt install`: To install the `ansible` package.
 
----
-
 ## 4. Usage - Command-line Options
 
 This script is not intended to be run directly by the user. It is called by `install_iac_tools.sh`.
@@ -66,7 +60,6 @@ sudo bash ./install_ansible.sh <ubuntu_ppa_codename>
 ```
    * <ubuntu_ppa_codename>: The codename of the Ubuntu PPA to use (e.g., jammy, focal, bionic). This is determined by install_iac_tools.sh based on the detected OS.
 
----
 ## 5. Examples
 As this script is meant to be called by install_iac_tools.sh, a direct execution example is for internal testing/understanding:
 
@@ -74,6 +67,6 @@ As this script is meant to be called by install_iac_tools.sh, a direct execution
 # Example: Manually trying to set up Ansible for Ubuntu 22.04 "Jammy Jellyfish" PPA
 sudo bash ./install_ansible.sh jammy
 ```
----
+
 ## 6. Verification
 After this script is successfully executed (usually as part of install_iac_tools.sh), Ansible should be installed. Verification is typically done after install_iac_tools.sh completes:
