@@ -1,5 +1,7 @@
 # Script: install_iac_tools.sh
 
+[[install_iac_tools.sh-UA|install_iac_tools.sh]]
+
 ## 1. Purpose
 This script orchestrates the installation of essential Infrastructure as Code (IaC) tools, primarily Ansible and OpenTofu, on Debian/Ubuntu-based systems. It also handles the installation of their dependencies and can optionally install common development tools.
 
