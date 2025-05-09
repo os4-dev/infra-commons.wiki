@@ -78,4 +78,4 @@ shellcheck --version (if installed with --dev or --dev-only)
 ```
 
 ## 7. Ukrainian Version / Українська версія
-[[install_iac_tools.sh-UA|Українська документація для install_iac_tools.sh]]
+[[install_iac_tools.sh-UA|install_iac_tools.sh]]
