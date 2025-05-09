@@ -1,6 +1,4 @@
-# Скрипт: install_ansible.sh (Українська версія)
-
-[[install_ansible.sh|Перейти до англійської версії (View English Version)]]
+[[Перейти до англійської версії (View English Version)|install_ansible.sh]]
 
 ## 1. Призначення
 
