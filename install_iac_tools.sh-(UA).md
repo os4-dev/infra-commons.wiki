@@ -67,3 +67,4 @@ sudo bash ./install_iac_tools.sh --dev
 sudo bash ./install_iac_tools.sh --dev-only
 ```
 ## 6. Перевірка
+Після запуску скрипту ви можете перевірити встановлення за допомогою:
