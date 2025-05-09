@@ -74,3 +74,6 @@ As this script is meant to be called by install_iac_tools.sh, a direct execution
 # Example: Manually trying to set up Ansible for Ubuntu 22.04 "Jammy Jellyfish" PPA
 sudo bash ./install_ansible.sh jammy
 ```
+---
+## 6. Verification
+After this script is successfully executed (usually as part of install_iac_tools.sh), Ansible should be installed. Verification is typically done after install_iac_tools.sh completes:
