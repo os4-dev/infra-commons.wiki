@@ -1,6 +1,6 @@
 # Скрипт: install_infra_utils.sh (Українська версія)
 
-[[install_infra_utils.sh|Перейти до англійської версії (View English Version)]]
+[[Читати англійською (View English Version)|install_infra_utils.sh]]
 
 ## 1. Призначення
 
