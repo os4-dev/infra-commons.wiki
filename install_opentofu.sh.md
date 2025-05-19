@@ -64,3 +64,24 @@ This script is not intended to be run directly by the user. It is called by `ins
 ```bash
 sudo bash ./install_opentofu.sh
 ```
+
+## 5. Examples
+
+As this script is meant to be called by `install_iac_tools.sh`, a direct execution example is primarily for internal testing or manual installation if `install_iac_tools.sh` is not used:
+
+```bash
+# Example: Manually installing OpenTofu
+sudo bash ./install_opentofu.sh
+```
+
+---
+
+## 6. Verification
+
+After this script is successfully executed (usually as part of `install_iac_tools.sh`), OpenTofu should be installed. Verification is typically done after `install_iac_tools.sh` completes:
+
+```bash
+tofu --version
+```
+
+This should display the installed OpenTofu version.
