@@ -1,3 +1,5 @@
+[[Читати англійською (View English Version)|Home]]
+
 # Ласкаво просимо до Wiki infra-commons!
 
 Ця Wiki надає детальну документацію для скриптів, модулів та ролей, що знаходяться в репозиторії [infra-commons](https://github.com/os4-dev/infra-commons).
