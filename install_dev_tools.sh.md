@@ -1,5 +1,3 @@
-# Script: install_dev_tools.sh
-
 [[install_dev_tools.sh-UA|Читати українською (View Ukrainian Version)]]
 
 ## 1. Purpose
