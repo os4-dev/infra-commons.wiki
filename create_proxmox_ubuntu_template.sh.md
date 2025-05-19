@@ -112,10 +112,9 @@ The `create_proxmox_ubuntu_template.sh` script is a comprehensive Bash script st
 
 ## 4. Usage - Command-line Options
 
-_bash
+```bash
 bash ./create_proxmox_ubuntu_template.sh [OPTIONS]
-bash_
-
+```
 **General Options:**
 * `-h, --help`: Show help message and exit.
 * `-c, --codename CODENAME`: **(Required)** Ubuntu version codename (e.g., `noble`, `jammy`, `focal`).
@@ -146,24 +145,24 @@ bash_
 ## 5. Examples
 
 1.  **Create a template for Ubuntu 22.04 (jammy) with default settings, prompting for manual guest setup:**
-    _bash
+    ```bash
     bash ./create_proxmox_ubuntu_template.sh --codename jammy
-    bash_
+    ```
 
 2.  **Create an Ubuntu 24.04 (noble) template, fully automated, specifying VMID and template name:**
-    _bash
+    ```bash
     bash ./create_proxmox_ubuntu_template.sh --codename noble --vmid 9100 --template-name noble-server-base --auto-vm-setup
-    bash_
+    ```
 
 3.  **Create a template, specifying storage, more cores/memory, and keeping the downloaded image:**
-    _bash
+    ```bash
     bash ./create_proxmox_ubuntu_template.sh --codename jammy --storage local-zfs --cores 4 --memory 4096 --keep-image
-    bash_
+    ```
 
 4.  **Force cleanup of an old temporary VM (ID 9050) if it was created by this script, then create a new template:**
-    _bash
+    ```bash
     bash ./create_proxmox_ubuntu_template.sh --codename focal --vmid 9050 --force-cleanup-vm
-    bash_
+    ```
 
 ## 6. Verification
 
