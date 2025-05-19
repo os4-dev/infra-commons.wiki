@@ -6,6 +6,5 @@
     * [[install_opentofu.sh]] - [[(UA)|install_opentofu.sh (UA)]] 
     * [[install_dev_tools.sh]] - [[(UA)|install_dev_tools.sh (UA)]] 
   * [[install_infra_utils.sh]] - [[(UA)|install_infra_utils.sh (UA)]]
-  * [[create_proxmox_ubuntu_template.sh]]
-  * [[create_proxmox_ubuntu_template.sh-UA|create_proxmox_ubuntu_template.sh (UA)]]
+  * [[create_proxmox_ubuntu_template.sh]] - [[(UA)|create_proxmox_ubuntu_template.sh (UA)]]
   * ... (інші скрипти)
