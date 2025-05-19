@@ -164,7 +164,6 @@ bash ./create_proxmox_ubuntu_template.sh [ОПЦІЇ]
     ```bash
     bash ./create_proxmox_ubuntu_template.sh --codename focal --vmid 9050 --force-cleanup-vm
     ```
-
 ## 6. Перевірка
 
 Після успішного завершення роботи скрипту:
