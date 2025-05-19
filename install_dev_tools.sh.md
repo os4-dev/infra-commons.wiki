@@ -1,4 +1,4 @@
-[[install_dev_tools.sh-UA|Читати українською (View Ukrainian Version)]]
+[[Читати українською (View Ukrainian Version)|install_dev_tools.sh (UA)]]
 
 ## 1. Purpose
 
