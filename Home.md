@@ -1,3 +1,5 @@
+[[Читати українською (View Ukrainian Version)|Home (UA)]]
+
 # Welcome to the infra-commons Wiki!
 
 This Wiki provides detailed documentation for the scripts, modules, and roles found in the [infra-commons repository](https://github.com/os4-dev/infra-commons).
