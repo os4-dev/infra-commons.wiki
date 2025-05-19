@@ -1,6 +1,4 @@
-# Скрипт: create_proxmox_ubuntu_template.sh (Українська версія)
-
-[[create_proxmox_ubuntu_template.sh|Перейти до англійської версії (View English Version)]]
+[[Читати англійською (View English Version)|create_proxmox_ubuntu_template.sh]]
 
 ## 1. Призначення
 
