@@ -1,6 +1,6 @@
 # Script: install_infra_utils.sh
 
-[[Читати українською (View Ukrainian Version)|install_opentofu.sh (UA)]]
+[[Читати українською (View Ukrainian Version)|install_infra_utils.sh (UA)]]
 
 ## 1. Purpose
 
