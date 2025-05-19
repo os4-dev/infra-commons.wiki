@@ -4,8 +4,6 @@
 
 This script is responsible for installing common development tools that are useful when working with infrastructure code, particularly shell scripts. Currently, its primary function is to install `shellcheck`, a static analysis tool for shell scripts. It is typically invoked by the main `install_iac_tools.sh` script when the `--dev` or `--dev-only` flags are used.
 
----
-
 ## 2. Prerequisites
 
 * **Operating System:** Debian or Ubuntu-based Linux distribution (as it uses `apt-get`).
@@ -13,8 +11,6 @@ This script is responsible for installing common development tools that are usef
 * **Permissions:** Root privileges (`sudo`) are required for package installation. This script expects to be run by `install_iac_tools.sh`, which already ensures root privileges.
 * **Internet connection:** Required for updating package lists and downloading the `shellcheck` package.
 * **Core utilities:** `apt-get`.
-
----
 
 ## 3. Architecture and Components
 
