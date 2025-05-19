@@ -54,26 +54,22 @@ sudo bash ./install_dev_tools.sh
 Since this script is an auxiliary script, direct execution is not its primary use case. It's executed as part of `install_iac_tools.sh`:
 
 * To install IaC tools and developer tools:
-    _bash```
+    ```bash
     sudo bash ./install_iac_tools.sh --dev
-    bash_
+    ```
 
 * To install only developer tools:
-    _bash
+    ```bash
     sudo bash ./install_iac_tools.sh --dev-only
-    bash_
-
----
+    ```
 
 ## 6. Verification
 
 After this script is successfully executed (as part of `install_iac_tools.sh --dev` or `install_iac_tools.sh --dev-only`), `shellcheck` should be installed.
 
 To verify:
-_bash
+```bash
 shellcheck --version
-bash_
+```
 
 This should display the installed version of `shellcheck`.
-
----
