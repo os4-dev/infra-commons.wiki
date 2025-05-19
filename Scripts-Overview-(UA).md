@@ -1,4 +1,4 @@
-[Читати англійською (View English Version)](https://github.com/os4-dev/infra-commons/wiki/Home)
+[[Читати англійською (View English Version)|Scripts Overview]]
 
 Директорія `scripts/` в [репозиторії infra-commons](https://github.com/os4-dev/infra-commons/tree/main/scripts) містить колекцію Bash-скриптів, призначених для автоматизації поширених завдань налаштування інфраструктури, встановлення інструментів та управління.
 
