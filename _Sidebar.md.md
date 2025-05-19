@@ -1,6 +1,6 @@
 * [[Home]] - [[(UA)|Home (UA)]]
 * **Scripts**
-  * [[Scripts Overview]]
+  * [[Scripts Overview]] - [[(UA)|Scripts Overview (UA)]]
   * [[install_iac_tools.sh]] - [[(UA)|install_iac_tools.sh (UA)]]
     * [[install_ansible.sh]] - [[(UA)|install_ansible.sh (UA)]]
     * [[install_opentofu.sh]] - [[(UA)|install_opentofu.sh (UA)]] 
