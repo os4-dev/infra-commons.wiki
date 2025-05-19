@@ -1,6 +1,4 @@
-# Скрипт: install_opentofu.sh (Українська версія)
-
-[[install_opentofu.sh|Перейти до англійської версії (View English Version)]]
+[[Читати англійською (View English Version)|install_ansible.sh]]
 
 ## 1. Призначення
 
