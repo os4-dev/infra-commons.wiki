@@ -79,9 +79,9 @@
 
 ## 4. Використання - Опції командного рядка
 
-_bash
+```bash
 bash ./install_infra_utils.sh [ОПЦІЇ]
-bash_
+```
 *(Примітка: `sudo` може викликатися всередині скрипту, якщо він запущений від імені звичайного користувача для встановлення пакетів.)*
 
 * **(без опцій):** Встановлює базові утиліти (`wget`, `curl`, `jq`, `virt-what`, `pwgen`; перевіряє/пропускає `qemu-utils` залежно від типу хоста) та виконує перевірку/запит на генерацію SSH-ключа.
@@ -96,24 +96,24 @@ bash_
 ## 5. Приклади
 
 1.  **Встановити базові утиліти та перевірити/згенерувати SSH-ключ:**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh
-    bash_
+    ```
 
 2.  **Вивести список доступних утиліт, які можна встановити:**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh --list-utils
-    bash_
+    ```
 
 3.  **Встановити базові утиліти та інструменти Python, але пропустити перевірку SSH-ключа:**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh --install-python --no-ssh-keygen
-    bash_
+    ```
 
 4.  **Встановити все, включаючи `sshpass` (використовуйте обережно):**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh --install-python --install-sshpass
-    bash_
+    ```
 
 ---
 
