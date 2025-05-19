@@ -61,7 +61,7 @@ The `install_opentofu.sh` script performs a sequence of steps to correctly set u
 
 This script is not intended to be run directly by the user. It is called by `install_iac_tools.sh` and does not expect any command-line arguments.
 
-```bash
+
 sudo bash ./install_opentofu.sh
 ```
 
