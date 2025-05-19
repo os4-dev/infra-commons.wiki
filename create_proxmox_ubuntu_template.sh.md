@@ -1,4 +1,4 @@
-[[create_proxmox_ubuntu_template.sh-UA|Читати українською (View Ukrainian Version)]]
+[[Читати українською (View Ukrainian Version)|install_infra_utils.sh (UA)]]
 
 ## 1. Purpose
 
