@@ -1,4 +1,4 @@
-[[Читати англійською (View English Version)|install_ansible.sh]]
+[[Читати англійською (View English Version)|install_opentofu.sh]]
 
 ## 1. Призначення
 
