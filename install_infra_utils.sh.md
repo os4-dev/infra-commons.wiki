@@ -1,12 +1,8 @@
-# Script: install_infra_utils.sh
-
 [[Читати українською (View Ukrainian Version)|install_infra_utils.sh (UA)]]
 
 ## 1. Purpose
 
 This script installs a collection of auxiliary utilities useful for general infrastructure work on Debian/Ubuntu-based systems. These utilities can help with tasks such as file downloading, JSON processing, VM image manipulation, password generation, detecting virtualization environments, and optionally, interacting with Proxmox VE API via Python.
-
----
 
 ## 2. Prerequisites
 
@@ -15,8 +11,6 @@ This script installs a collection of auxiliary utilities useful for general infr
 * **Permissions:** Root privileges (`sudo`) are required for package installation if the script is not run as root. The script attempts to use `sudo` automatically if needed.
 * **Internet connection:** Required for downloading package lists and software packages.
 * **Core utilities:** `dpkg`, `apt`, `command`, `grep`, `tput` are expected to be present.
-
----
 
 ## 3. Architecture and Components
 
@@ -75,13 +69,11 @@ The `install_infra_utils.sh` script is structured with several internal function
     * `hostname`, `date`, `whoami`: For default SSH key comment.
     * `rm` (implicitly by `cleanup_on_exit` trap for temp files if any were created by this script specifically).
 
----
-
 ## 4. Usage - Command-line Options
 
-_bash
+```bash
 bash ./install_infra_utils.sh [OPTIONS]
-bash_
+```
 *(Note: `sudo` might be invoked internally by the script if run as a non-root user for package installations.)*
 
 * **(no options):** Installs core utilities (`wget`, `curl`, `jq`, `virt-what`, `pwgen`; checks/skips `qemu-utils` based on host type) and performs the SSH key check/generation prompt.
@@ -91,31 +83,28 @@ bash_
 * `--install-python`: Installs Python3, pip, and the 'proxmoxer' Python library.
 * `--install-sshpass`: Installs 'sshpass' (USE WITH CAUTION, as it can expose passwords).
 
----
 
 ## 5. Examples
 
 1.  **Install core utilities and check/generate SSH key:**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh
-    bash_
+    ```
 
 2.  **List available utilities that can be installed:**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh --list-utils
-    bash_
+    ```
 
 3.  **Install core utilities and Python tools, but skip SSH key check:**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh --install-python --no-ssh-keygen
-    bash_
+    ```
 
 4.  **Install everything including `sshpass` (use cautiously):**
-    _bash
+    ```bash
     bash ./install_infra_utils.sh --install-python --install-sshpass
-    bash_
-
----
+    ```
 
 ## 6. Verification
 
