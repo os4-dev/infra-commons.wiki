@@ -1,6 +1,4 @@
-# Скрипт: install_dev_tools.sh (Українська версія)
-
-[[install_dev_tools.sh|Перейти до англійської версії (View English Version)]]
+[[Читати англійською (View English Version)|install_dev_tools.sh]]
 
 ## 1. Призначення
 
