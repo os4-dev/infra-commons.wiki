@@ -39,25 +39,22 @@ The `install_dev_tools.sh` script is a straightforward utility with a focused ta
     * `apt-get install`: To install the `shellcheck` package.
     * `command -v`: To check if `shellcheck` is already installed and in the PATH.
 
----
-
 ## 4. Usage - Command-line Options
 
 This script is not intended to be run directly by the user. It is called by `install_iac_tools.sh` when the `--dev` or `--dev-only` flags are specified. It does not accept any command-line arguments itself.
 
 If, for some reason, it needed to be run manually (e.g., for testing), it would be:
-_bash
+```bash
 sudo bash ./install_dev_tools.sh
-bash_
+```
 
----
 
 ## 5. Examples
 
 Since this script is an auxiliary script, direct execution is not its primary use case. It's executed as part of `install_iac_tools.sh`:
 
 * To install IaC tools and developer tools:
-    _bash
+    _bash```
     sudo bash ./install_iac_tools.sh --dev
     bash_
 
