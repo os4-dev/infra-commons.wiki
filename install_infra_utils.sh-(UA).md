@@ -106,8 +106,6 @@ bash ./install_infra_utils.sh [ОПЦІЇ]
     bash ./install_infra_utils.sh --install-python --install-sshpass
     ```
 
----
-
 ## 6. Перевірка
 
 Після запуску скрипту з потрібними опціями, ви можете перевірити встановлення за допомогою таких команд:
@@ -123,5 +121,3 @@ bash ./install_infra_utils.sh [ОПЦІЇ]
 * `pip3 show proxmoxer` (якщо використано `--install-python`)
 * `sshpass -V` (якщо використано `--install-sshpass`)
 * Перевірте наявність SSH-ключів у `~/.ssh/` (наприклад, `ls -la ~/.ssh/id_ed25519*`).
-
----
