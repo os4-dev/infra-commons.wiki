@@ -1,3 +1,4 @@
+[[Читати українською (View Ukrainian Version)|Scripts Overview (UA)]]
 
 The `scripts/` directory in the [infra-commons repository](https://github.com/os4-dev/infra-commons/tree/main/scripts) contains a collection of Bash scripts designed to automate common infrastructure setup, tool installation, and management tasks.
 
