@@ -8,3 +8,4 @@
   * [[install_infra_utils.sh]] - [[(UA)|install_infra_utils.sh (UA)]]
   * [[create_proxmox_ubuntu_template.sh]] - [[(UA)|create_proxmox_ubuntu_template.sh (UA)]]
   * **Загальна стратегія та Підходи**
+    * [[create_proxmox_ubuntu_template.sh]] - [[(UA)|create_proxmox_ubuntu_template.sh (UA)]]
