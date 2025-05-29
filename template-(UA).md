@@ -1,4 +1,4 @@
-[[Читати англійською (View English Version)|template.sh]]
+[[Читати англійською (View English Version)|template]]
 
 # Шаблон Сторінки Документації
 
