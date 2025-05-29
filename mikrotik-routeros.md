@@ -1,4 +1,4 @@
-[[Читати українською (View Ukrainian Version)|mikrotik-routeros-ua]]
+[[Читати українською (View Ukrainian Version)|mikrotik routeros (UA)]]
 
 ## 1. Purpose
 
