@@ -78,8 +78,8 @@
 
 ## 4. Використання - Опції командного рядка
 
-__bash
-Usage: ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
+```text
+Usage: sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
 
 Options:
   -h, --help                             Показати це повідомлення допомоги та вийти.
@@ -116,14 +116,14 @@ Options:
   --qemu-agent                           Увімкнути QEMU Guest Agent.
   --cpu-type CPU_TYPE                    Тип ЦП для ВМ (наприклад, host, kvm64). За замовчуванням: host.
   --dry-run                              Вивести команди, які б були виконані, але не виконувати їх.
-bash__
+```
 
 ## 5. Приклади
 
 1.  **Інтерактивний режим (запитає всі налаштування, включно з ручною конфігурацією ВМ):**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh -i
-    bash__
+    ```
 
 2.  **Неінтерактивний режим з мінімальними параметрами, конкретним VMID, власною назвою шаблону та базовим автоматичним налаштуванням ВМ:**
     __bash
