@@ -1,6 +1,6 @@
-[[Читати англійською (View English Version)|template]]
+[[Читати англійською (View English Version)|template.sh]]
 
-# Шаблон Сторінки Документації (`template-ua.md`)
+# Шаблон Сторінки Документації
 
 ## 1. Призначення
 
