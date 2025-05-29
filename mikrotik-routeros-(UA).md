@@ -81,9 +81,9 @@
 
 ## 4. Використання - Опції командного рядка
 
-__bash
+```bash
 sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh [ОПЦІЇ]
-bash__
+```
 
 * `-h, --help`: Показати це повідомлення довідки та вийти.
 * `-i, --interactive`: Примусово увімкнути інтерактивний режим з використанням `whiptail` (запитує всі налаштування).
@@ -110,17 +110,17 @@ bash__
 ## 5. Приклади
 
 1.  **Простий інтерактивний режим (запитує налаштування, українською, якщо доступний `whiptail`):**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh -i --lang uk
-    bash__
+    ```
 
 2.  **Неінтерактивний режим з мінімально необхідними параметрами (інші за замовчуванням):**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm
-    bash__
+    ```
 
 3.  **Неінтерактивний режим з багатьма вказаними параметрами:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh \
       --vmid 777 \
       --hostname my-mikrotik-gw \
@@ -133,12 +133,12 @@ bash__
       --image-storage nas-iso-storage \
       --add-tags gateway,firewall,networking \
       --start
-    bash__
+    ```
 
 4.  **Примусово перезавантажити образ на постійне сховище образів:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm --image-storage nas-iso-storage --force-download --chr-version 7.15.3
-    bash__
+    ```
 
 ## 6. Перевірка
 
