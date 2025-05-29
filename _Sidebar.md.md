@@ -5,7 +5,7 @@
     * [[install_ansible.sh]] - [[(UA)|install_ansible.sh (UA)]]
     * [[install_opentofu.sh]] - [[(UA)|install_opentofu.sh (UA)]] 
     * [[install_dev_tools.sh]] - [[(UA)|install_dev_tools.sh (UA)]] 
-  * [[install_infra_utils.sh]] - [[(UA)|install_infra_utils.sh (UA)]]
-  * [[create_proxmox_ubuntu_template.sh]] - [[(UA)|create_proxmox_ubuntu_template.sh (UA)]]
+  * [[install_infra_utils.sh]] - [[(UA)|install_infra_utils.sh (UA)]]  
   * **proxmox-helpers**
+    * [[ubuntu_cloud.sh]] - [[(UA)|ubuntu_cloud.sh (UA)]]
     * [[create_proxmox_ubuntu_template.sh]] - [[(UA)|create_proxmox_ubuntu_template.sh (UA)]]
