@@ -1,4 +1,4 @@
-[[Читати англійською (View English Version)|mikrotik routeros.sh]]
+[[Читати англійською (View English Version)|mikrotik routeros]]
 
 ## 1. Призначення
 
