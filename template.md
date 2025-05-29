@@ -21,9 +21,9 @@ To create documentation for a new script using this template:
 5.  **Fill Sections**: Populate each section of the template with specific details relevant to the script you are documenting. Refer to the "Structure of the Documentation Template" section below for guidance on what each section should contain.
 6.  **Adhere to Formatting**: Follow the Markdown formatting guidelines, especially for code blocks.
 7.  **Update Sidebar**: Add a link to your new documentation page(s) in the `_Sidebar.md` file to make it discoverable. Example:
-    __text
+    ```text
     * [[your-new-script.sh|your-new-script]] - [[(UA)|your-new-script-ua]]
-    text__
+    ```
 
 ## 3. Structure of the Documentation Template
 
