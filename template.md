@@ -1,4 +1,4 @@
-[[Читати українською (View Ukrainian Version)|template (UA]]
+[[Читати українською (View Ukrainian Version)|template (UA)]]
 
 # Documentation Page Template
 
