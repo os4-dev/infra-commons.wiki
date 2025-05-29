@@ -7,7 +7,7 @@
     * [[install_dev_tools.sh]] - [[(UA)|install_dev_tools.sh (UA)]]
   * [[install_infra_utils.sh]] - [[(UA)|install_infra_utils.sh (UA)]]
   * **proxmox-helpers**
-    * [[ubuntu_cloud_img.sh]] - [[(UA)|ubuntu_cloud_img.sh (UA)]]
+    * [[ubuntu_cloud_img.sh|ubuntu_cloud_img]] - [[(UA)|ubuntu_cloud_img (UA)]]
     * [[mikrotik-routeros.sh|mikrotik-routeros]] - [[(UA)|mikrotik-routeros (UA)]]
 ---
   * [[template.sh]] - [[(UA)|template.sh (UA)]]
