@@ -10,4 +10,4 @@
     * [[ubuntu_cloud_img.sh|ubuntu_cloud_img]] - [[(UA)|ubuntu_cloud_img (UA)]]
     * [[mikrotik-routeros.sh|mikrotik-routeros]] - [[(UA)|mikrotik-routeros (UA)]]
 ---
-  * [[template.sh]] - [[(UA)|template.sh (UA)]]
+  * [[template.sh|template]] - [[(UA)|template (UA)]]
