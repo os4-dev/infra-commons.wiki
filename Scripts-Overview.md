@@ -12,8 +12,9 @@ Below is a list of available scripts. Click on a script name to view its detaile
 * **[[install_dev_tools.sh]]**: Installs common development tools useful when working with infrastructure code (e.g., `shellcheck`). (Typically called by `install_iac_tools.sh`)
 * **[[install_infra_utils.sh]]**: Installs auxiliary utilities for general infrastructure work (e.g., `jq`, `qemu-utils`, `pwgen`, SSH key setup).
 
-## Template Creation Scripts
+## Proxmox Helper Scripts (Template/VM Creation)
 
-* **[[create_proxmox_ubuntu_template.sh]]**: Automates the creation of Ubuntu cloud-init KVM templates on Proxmox VE, from image download to template finalization.
+* **[[ubuntu_cloud_img.sh]]**: Automates the creation of an Ubuntu cloud-init KVM template on Proxmox VE, from image download to template finalization.
+* **[[mikrotik-routeros.sh]]**: Automates the creation of a Mikrotik RouterOS CHR Virtual Machine on Proxmox VE.
 
 *(This list will be updated as new scripts are added.)*
