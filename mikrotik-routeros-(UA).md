@@ -137,7 +137,11 @@ sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh [ОПЦІЇ]
 
 4.  **Примусово перезавантажити образ на постійне сховище образів:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm --image-storage nas-iso-storage --force-download --chr-version 7.15.3
+    sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh \
+      --storage local-lvm \
+      --image-storage nas-iso-storage \
+      --force-download 
+      --chr-version 7.15.3
     ```
 
 ## 6. Перевірка
