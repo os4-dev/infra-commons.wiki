@@ -1,4 +1,4 @@
-[[Читати українською (View Ukrainian Version)|create_proxmox_ubuntu_template.sh (UA)]]
+[[Читати українською (View Ukrainian Version)|ubuntu_cloud_img.sh (UA)]]
 
 ## 1. Purpose
 
