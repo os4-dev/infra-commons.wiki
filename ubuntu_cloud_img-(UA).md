@@ -1,4 +1,4 @@
-[[Читати англійською (View English Version)|ubuntu_cloud_img.sh]]
+[[Читати англійською (View English Version)|ubuntu_cloud_img]]
 
 ## 1. Призначення
 
