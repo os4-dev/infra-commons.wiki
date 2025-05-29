@@ -78,8 +78,8 @@ The `main()` function orchestrates these steps. Logging functions (`log_info`, `
 
 ## 4. Usage - Command-line Options
 
-```bash
-Usage: ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
+```text
+Usage: bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
 
 Options:
   -h, --help                             Show this help message and exit.
