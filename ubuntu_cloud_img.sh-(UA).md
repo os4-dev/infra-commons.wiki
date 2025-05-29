@@ -1,4 +1,4 @@
-[[Читати англійською (View English Version)|create_proxmox_ubuntu_template.sh]]
+[[Читати англійською (View English Version)|ubuntu_cloud_img.sh]]
 
 ## 1. Призначення
 
