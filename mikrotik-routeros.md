@@ -143,7 +143,11 @@ If `--image-storage` is provided and points to a `dir` or `nfs` type storage wit
 
 5.  **Force re-download of the image to a persistent image storage:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm --image-storage nas-iso-storage --force-download --chr-version 7.15.3
+    sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh  \
+      --storage local-lvm \
+      --image-storage nas-iso-storage \
+      --force-download \
+      --chr-version 7.15.3
     ```
 
 ## 6. Verification
