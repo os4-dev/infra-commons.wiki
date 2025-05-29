@@ -114,7 +114,7 @@ If `--image-storage` is provided and points to a `dir` or `nfs` type storage wit
 1.  **Simple interactive mode (prompts for settings, English if `whiptail` is available):**
     ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh -i
-    bash```
+    ```
 2.  **Simple interactive mode in Ukrainian:**
     ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh -i --lang uk
@@ -123,7 +123,7 @@ If `--image-storage` is provided and points to a `dir` or `nfs` type storage wit
 3.  **Non-interactive mode with minimal required parameters (uses defaults for others):**
     ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm
-    bash```
+    ```
 
 4.  **Non-interactive mode with many parameters specified:**
     ```bash
