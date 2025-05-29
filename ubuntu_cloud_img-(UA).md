@@ -127,17 +127,30 @@ Options:
 
 2.  **Неінтерактивний режим з мінімальними параметрами, конкретним VMID, власною назвою шаблону та базовим автоматичним налаштуванням ВМ:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --vmid 9100 --template-name noble-server-base --auto-vm-setup
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename noble \
+      --vmid 9100 \
+      --template-name noble-server-base \
+      --auto-vm-setup
     ```
 
 3.  **Створити шаблон, вказавши сховище, більше ядер/пам'яті, зберігши завантажений образ та використовуючи EFI:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename jammy --storage local-zfs --cores 4 --memory 4096 --keep-image --use-efi
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename jammy \
+      --storage local-zfs \
+      --cores 4 \
+      --memory 4096 \
+      --keep-image \
+      --use-efi
     ```
 
 4.  **Примусово очистити стару тимчасову ВМ (якщо вона існує з визначеним тимчасовим ID) та існуючий шаблон з такою ж назвою, потім створити новий шаблон:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename focal --template-name focal-base --force-cleanup-vm --force-cleanup-template
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename focal \
+      --template-name focal-base \
+      --force-cleanup-vm --force-cleanup-template
     ```
 
 5.  **Надати власні user-data для cloud-init та встановити конкретний часовий пояс:**
