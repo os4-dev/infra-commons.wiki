@@ -1,4 +1,4 @@
-[[Читати українською|template-ua]]
+[[Читати українською|template (UA)]]
 
 # Documentation Page Template (`template.md`)
 
