@@ -7,5 +7,5 @@
     * [[install_dev_tools.sh]] - [[(UA)|install_dev_tools.sh (UA)]] 
   * [[install_infra_utils.sh]] - [[(UA)|install_infra_utils.sh (UA)]]  
   * **proxmox-helpers**
-    * [[ubuntu_cloud.sh]] - [[(UA)|ubuntu_cloud.sh (UA)]]
+    * [[ubuntu_cloud.sh]] - [[(UA)|ubuntu_cloud_img.sh (UA)]]
     * [[create_proxmox_ubuntu_template.sh]] - [[(UA)|create_proxmox_ubuntu_template.sh (UA)]]
