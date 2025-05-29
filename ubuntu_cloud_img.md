@@ -194,8 +194,3 @@ After the script successfully completes:
 ## 7. Original Script
 
 This script is part of the `infra-commons` collection and is maintained within that repository. It might draw inspiration from various publicly available scripts and Proxmox VE documentation best practices but is developed as an original utility for this project.
-
----
-[[КІНЕЦЬ АНГЛІЙСЬКОЇ ВЕРСІЇ ДОКУМЕНТАЦІЇ]]
----
-
