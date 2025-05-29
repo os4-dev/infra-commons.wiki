@@ -1,4 +1,4 @@
-[[Читати українською (View Ukrainian Version)|ubuntu_cloud_img.sh (UA)]]
+[[Читати українською (View Ukrainian Version)|ubuntu_cloud_img (UA)]]
 
 ## 1. Purpose
 
