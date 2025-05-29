@@ -1,9 +1,5 @@
 [[Читати українською (View Ukrainian Version)|ubuntu_cloud_img (UA)]]
 
-[[НОВА АНГЛІЙСЬКА ВЕРСІЯ ДОКУМЕНТАЦІЇ ДЛЯ ФАЙЛУ ubuntu_cloud_img.sh.md]]
----
-[[Читати українською (View Ukrainian Version)|ubuntu_cloud_img.sh-ua]]
-
 ## 1. Purpose
 
 This script automates the creation of Ubuntu cloud-init enabled KVM templates on a Proxmox VE host. It handles the entire lifecycle from downloading an official Ubuntu cloud image to configuring a temporary Virtual Machine (VM), preparing it, and converting it into a reusable Proxmox VE template. The resulting template is suitable for rapid deployment of new VMs managed via cloud-init.
@@ -82,7 +78,7 @@ The `main()` function orchestrates these steps. Logging functions (`log_info`, `
 
 ## 4. Usage - Command-line Options
 
-__bash
+```bash
 Usage: ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
 
 Options:
@@ -120,29 +116,29 @@ Options:
   --qemu-agent                           Enable QEMU Guest Agent.
   --cpu-type CPU_TYPE                    CPU type for the VM (e.g., host, kvm64). Default: host.
   --dry-run                              Print commands that would be executed, but do not execute them.
-bash__
+```
 
 ## 5. Examples
 
 1.  **Interactive mode (will prompt for all settings, including manual VM configuration):**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh -i
-    bash__
+    ```
 
 2.  **Non-interactive mode with minimal parameters, specific VMID, custom template name, and basic auto VM setup:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --vmid 9100 --template-name noble-server-base --auto-vm-setup
-    bash__
+    ```
 
 3.  **Create a template, specifying storage, more cores/memory, keeping the downloaded image, and using EFI:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename jammy --storage local-zfs --cores 4 --memory 4096 --keep-image --use-efi
-    bash__
+    ```
 
 4.  **Force cleanup of an old temporary VM (if it exists with the determined temporary ID) and an existing template with the same name, then create a new template:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename focal --template-name focal-base --force-cleanup-vm --force-cleanup-template
-    bash__
+    ```
 
 5.  **Provide custom cloud-init user-data and set a specific timezone:**
     __bash
