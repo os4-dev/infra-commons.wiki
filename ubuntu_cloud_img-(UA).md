@@ -126,35 +126,36 @@ Options:
     ```
 
 2.  **Неінтерактивний режим з мінімальними параметрами, конкретним VMID, власною назвою шаблону та базовим автоматичним налаштуванням ВМ:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --vmid 9100 --template-name noble-server-base --auto-vm-setup
-    bash__
+    ```
 
 3.  **Створити шаблон, вказавши сховище, більше ядер/пам'яті, зберігши завантажений образ та використовуючи EFI:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename jammy --storage local-zfs --cores 4 --memory 4096 --keep-image --use-efi
-    bash__
+    ```
 
 4.  **Примусово очистити стару тимчасову ВМ (якщо вона існує з визначеним тимчасовим ID) та існуючий шаблон з такою ж назвою, потім створити новий шаблон:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename focal --template-name focal-base --force-cleanup-vm --force-cleanup-template
-    bash__
+    ```
 
 5.  **Надати власні user-data для cloud-init та встановити конкретний часовий пояс:**
-    __bash
+    ```text
     # Приклад user-data.yaml:
     # packages:
     #  - nginx
     # runcmd:
     #  - systemctl enable --now nginx
-
+    ```
+    ```bash
     # cat > my-userdata.yaml <<EOL
     # #cloud-config
     # packages:
     #  - neofetch
     # EOL
     # sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --cloud-init-user-data ./my-userdata.yaml --timezone Europe/Kyiv --auto-vm-setup
-    bash__
+    ```
     *(Переконайтеся, що `my-userdata.yaml` існує, або змініть команду відповідно)*
 
 ## 6. Перевірка
@@ -176,7 +177,3 @@ Options:
 ## 7. Оригінальний скрипт
 
 Цей скрипт є частиною колекції `infra-commons` та підтримується в межах цього репозиторію. Він може черпати натхнення з різних загальнодоступних скриптів та найкращих практик документації Proxmox VE, але розроблений як оригінальна утиліта для цього проекту.
-
----
-[[КІНЕЦЬ УКРАЇНСЬКОЇ ВЕРСІЇ ДОКУМЕНТАЦІЇ]]
----
