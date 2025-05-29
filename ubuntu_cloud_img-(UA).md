@@ -149,12 +149,16 @@ Options:
     #  - systemctl enable --now nginx
     ```
     ```bash
-    # cat > my-userdata.yaml <<EOL
-    # #cloud-config
-    # packages:
-    #  - neofetch
-    # EOL
-    # sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --cloud-init-user-data ./my-userdata.yaml --timezone Europe/Kyiv --auto-vm-setup
+    cat > my-userdata.yaml <<EOL
+      #cloud-config
+     packages:
+      - neofetch
+     EOL
+     sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+       --codename noble 
+       --cloud-init-user-data ./my-userdata.yaml 
+       --timezone Europe/Kyiv 
+       --auto-vm-setup
     ```
     *(Переконайтеся, що `my-userdata.yaml` існує, або змініть команду відповідно)*
 
