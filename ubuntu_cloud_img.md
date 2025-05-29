@@ -79,7 +79,7 @@ The `main()` function orchestrates these steps. Logging functions (`log_info`, `
 ## 4. Usage - Command-line Options
 
 ```text
-Usage: bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
+Usage: sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh [OPTIONS]
 
 Options:
   -h, --help                             Show this help message and exit.
@@ -141,7 +141,7 @@ Options:
     ```
 
 5.  **Provide custom cloud-init user-data and set a specific timezone:**
-    __bash
+    ```bash
     # Example user-data.yaml:
     # packages:
     #  - nginx
@@ -154,7 +154,7 @@ Options:
     #  - neofetch
     # EOL
     # sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --cloud-init-user-data ./my-userdata.yaml --timezone Europe/Kyiv --auto-vm-setup
-    bash__
+    ```
     *(Ensure `my-userdata.yaml` exists or adjust the command accordingly)*
 
 ## 6. Verification
