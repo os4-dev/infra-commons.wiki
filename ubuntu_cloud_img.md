@@ -127,17 +127,31 @@ Options:
 
 2.  **Non-interactive mode with minimal parameters, specific VMID, custom template name, and basic auto VM setup:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --vmid 9100 --template-name noble-server-base --auto-vm-setup
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename noble \
+      --vmid 9100 \
+      --template-name noble-server-base \
+      --auto-vm-setup
     ```
 
 3.  **Create a template, specifying storage, more cores/memory, keeping the downloaded image, and using EFI:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename jammy --storage local-zfs --cores 4 --memory 4096 --keep-image --use-efi
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename jammy \
+      --storage local-zfs \
+      --cores 4 \
+      --memory 4096 \
+      --keep-image \
+      --use-efi
     ```
 
 4.  **Force cleanup of an old temporary VM (if it exists with the determined temporary ID) and an existing template with the same name, then create a new template:**
     ```bash
-    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename focal --template-name focal-base --force-cleanup-vm --force-cleanup-template
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename focal \
+      --template-name focal-base \
+      --force-cleanup-vm \
+      --force-cleanup-template
     ```
 
 5.  **Provide custom cloud-init user-data and set a specific timezone:**
@@ -148,12 +162,16 @@ Options:
     # runcmd:
     #  - systemctl enable --now nginx
 
-    # cat > my-userdata.yaml <<EOL
-    # #cloud-config
-    # packages:
-    #  - neofetch
-    # EOL
-    # sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh --codename noble --cloud-init-user-data ./my-userdata.yaml --timezone Europe/Kyiv --auto-vm-setup
+    cat > my-userdata.yaml <<EOL
+     #cloud-config
+     packages:
+      - neofetch
+     EOL
+    sudo bash ./scripts/proxmox-helpers/ubuntu_cloud_img.sh \
+      --codename noble \
+      --cloud-init-user-data ./my-userdata.yaml \
+      --timezone Europe/Kyiv \
+      --auto-vm-setup
     ```
     *(Ensure `my-userdata.yaml` exists or adjust the command accordingly)*
 
