@@ -1,6 +1,6 @@
-[[Читати українською|template (UA)]]
+[[Читати українською (View Ukrainian Version)|template (UA]]
 
-# Documentation Page Template (`template.md`)
+# Documentation Page Template
 
 ## 1. Purpose
 
