@@ -83,9 +83,9 @@ The `mikrotik-routeros.sh` script is a Bash script organized into multiple funct
 
 ## 4. Usage - Command-line Options
 
-__bash
+```bash
 sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh [OPTIONS]
-bash__
+```
 
 * `-h, --help`: Show this help message and exit.
 * `-i, --interactive`: Force interactive mode using `whiptail` (prompts for all settings).
@@ -112,22 +112,21 @@ If `--image-storage` is provided and points to a `dir` or `nfs` type storage wit
 ## 5. Examples
 
 1.  **Simple interactive mode (prompts for settings, English if `whiptail` is available):**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh -i
-    bash__
-
+    bash```
 2.  **Simple interactive mode in Ukrainian:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh -i --lang uk
-    bash__
+    ```
 
 3.  **Non-interactive mode with minimal required parameters (uses defaults for others):**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm
-    bash__
+    bash```
 
 4.  **Non-interactive mode with many parameters specified:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh \
       --vmid 777 \
       --hostname my-mikrotik-gw \
@@ -140,12 +139,12 @@ If `--image-storage` is provided and points to a `dir` or `nfs` type storage wit
       --image-storage nas-iso-storage \
       --add-tags gateway,firewall,networking \
       --start
-    bash__
+    ```
 
 5.  **Force re-download of the image to a persistent image storage:**
-    __bash
+    ```bash
     sudo bash ./scripts/proxmox-helpers/mikrotik-routeros.sh --storage local-lvm --image-storage nas-iso-storage --force-download --chr-version 7.15.3
-    bash__
+    ```
 
 ## 6. Verification
 
