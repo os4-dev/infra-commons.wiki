@@ -17,4 +17,8 @@ Below is a list of available scripts. Click on a script name to view its detaile
 * **[[ubuntu_cloud_img.sh|ubuntu_cloud_img]]**: Automates the creation of an Ubuntu cloud-init KVM template on Proxmox VE, from image download to template finalization.
 * **[[mikrotik-routeros.sh|mikrotik-routeros]]**: Automates the creation of a Mikrotik RouterOS CHR Virtual Machine on Proxmox VE.
 
+## RouterOS Scripts
+
+* **[[proxmox-chr-init.rsc|proxmox-chr-init]]**: Handles the initial network configuration for a MikroTik CHR cloned from a Proxmox template, ensuring network connectivity on first boot.
+
 *(This list will be updated as new scripts are added.)*
