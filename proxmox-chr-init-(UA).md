@@ -1,7 +1,5 @@
 [[View English Version|proxmox-chr-init]]
 
-# Початкове налаштування мережі CHR у Proxmox (`proxmox-chr-init.rsc`)
-
 ## 1. Призначення
 
 Цей скрипт призначений для виконання під час **першого завантаження** екземпляра MikroTik Cloud Hosted Router (CHR), який було клоновано із шаблону в середовищі Proxmox VE.
