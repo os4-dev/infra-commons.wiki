@@ -1,6 +1,4 @@
-[[Читати українською|proxmox-chr-init-ua]]
-
-# Proxmox CHR First Boot Network Initialization (`proxmox-chr-init.rsc`)
+[[Читати українською|proxmox-chr-init (UA)]]
 
 ## 1. Purpose
 
