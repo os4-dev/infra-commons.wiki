@@ -40,7 +40,7 @@
 
 Ви повинні відредагувати скрипт і замінити значення-заповнювачі в розділі "USER-DEFINED PARAMETERS".
 
-__text
+```text
 # Бажана статична IP-адреса та підмережа для інтерфейсу керування.
 # Цей запис IP ПОВИНЕН вже існувати у списку /ip address шаблону.
 # Приклад: "192.168.88.1/24"
@@ -49,13 +49,13 @@ __text
 # Описова назва, яку ви хочете призначити інтерфейсу керування.
 # Приклад: "ether1-mgmt" або "WAN"
 :local mgmtInterfaceName "CHANGE_ME_INTERFACE_NAME";
-text__
+```
 
 ### Крок 2: Додайте скрипт і планувальник до CHR
 
 Увійдіть до свого шаблону CHR через термінал і виконайте наступний блок команд. Це створить запис скрипту з назвою `first-boot-setup` та завдання планувальника `run-init-script`, яке виконає його один раз під час наступного запуску.
 
-__bash
+```text
 /system script add name="first-boot-setup" owner=admin policy=read,write,reboot,test source={
 # === CHR Minimalist First Boot Interface Setup ===
 :log info "--- Starting First Boot Interface Setup Script ---";
@@ -90,15 +90,14 @@ __bash
 }
 
 /system scheduler add name="run-init-script" on-event="/system script run first-boot-setup" start-time=startup
-bash__
-
+```
 Після виконання цієї команди ви можете вимкнути ВМ і перетворити її на шаблон Proxmox.
 
 ## 5. Приклад конфігурації
 
 Ось приклад правильно заповненого розділу параметрів:
 
-__text
+```text
 # Бажана статична IP-адреса та підмережа для інтерфейсу керування.
 # Приклад: "192.168.88.1/24"
 :local mgmtIP "10.100.0.2/24";
@@ -106,7 +105,7 @@ __text
 # Описова назва, яку ви хочете призначити інтерфейсу керування.
 # Приклад: "ether1-mgmt" або "WAN"
 :local mgmtInterfaceName "ether1-mgmt";
-text__
+```
 
 ## 6. Перевірка
 
