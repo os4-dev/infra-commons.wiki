@@ -9,5 +9,7 @@
   * **proxmox-helpers**
     * [[ubuntu_cloud_img.sh|ubuntu_cloud_img]] - [[(UA)|ubuntu_cloud_img (UA)]]
     * [[mikrotik-routeros.sh|mikrotik-routeros]] - [[(UA)|mikrotik-routeros (UA)]]
+  * **routeros**
+    * [[proxmox-chr-init.rsc|proxmox-chr-init]] - [[(UA)|proxmox-chr-init (UA)]]
 ---
   * [[template.sh|template]] - [[(UA)|template (UA)]]
