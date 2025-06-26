@@ -17,4 +17,8 @@
 * **[[ubuntu_cloud_img.sh|ubuntu_cloud_img (UA)]]**: Автоматизує створення KVM-шаблонів Ubuntu cloud-init на Proxmox VE, від завантаження образу до фіналізації шаблону.
 * **[[mikrotik-routeros.sh|mikrotik-routeros (UA)]]**: Автоматизує створення віртуальної машини Mikrotik RouterOS CHR на Proxmox VE.
 
+## Скрипти RouterOS
+
+* **[[proxmox-chr-init.rsc|proxmox-chr-init (UA)]]**: Виконує початкове налаштування мережі для MikroTik CHR, клонованого з шаблону Proxmox, забезпечуючи підключення до мережі під час першого завантаження.
+
 *(Цей список буде оновлюватися в міру додавання нових скриптів.)*
